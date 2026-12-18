@@ -24,27 +24,30 @@
 
 ## Character Bible
 
-Paste the visual part verbatim into every image prompt where the character appears; the voice goes into the dialogue tone.
+Each character has two lines: the full line (first) and the upper-body line (second: hair, face, top and accessories only, nothing below the chest). The upper-body line goes into the character reference prompt and every close-up, extreme close-up and medium close-up Image Prompt, and close-ups and medium close-ups add "framed from mid-chest up, legs and feet out of frame"; the full line goes into medium, wide and over-the-shoulder Image Prompts. In the live test (2026-12-18) a close-up made from a full line naming trousers and boots, with a full-body reference, came out full-body. Paste the visual part verbatim; the voice goes into the dialogue tone.
 
 - `PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge; voice: squeaky, fast, overconfident`
+  - upper-body: `PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge`
 - `DOT — 30, short IT tech, sharp narrow eyes, purple bob haircut, black hoodie with a yellow lightning-bolt patch, headset around her neck; voice: deadpan, dry, quick`
+  - upper-body: `DOT — 30, IT tech, sharp narrow eyes, purple bob haircut, black hoodie with a yellow lightning-bolt patch, headset around her neck`
 - `MR. GRANT — 60, round bald boss, bushy white mustache, tight brown suit, bright red tie; voice: booming, pompous`
+  - upper-body: `MR. GRANT — 60, round bald boss, bushy white mustache, tight brown suit jacket, bright red tie`
 
 ## Character reference images (Section 4, once per character)
 
-Create Image with each prompt below, then click **+ Consistent Character** and save it under the character's name.
+Create Image with each prompt below (it returns two images: click the chest-up one to select it; if neither is chest-up, regenerate once), then hover it and click **Save Image** (the floppy icon; it lands in **Media Library → My Media → My AI Images**; if Save Image is missing, use **+ Consistent Character**). Note which My AI Images tile is which character. In each shot below, the named characters go into **Reference Photo** (and **Reference Photo 2** for a second one) via **Select Image → My AI Images → Choose**.
 
 **PIP**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 **DOT**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of DOT — 30, short IT tech, sharp narrow eyes, purple bob haircut, black hoodie with a yellow lightning-bolt patch, headset around her neck. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of DOT — 30, IT tech, sharp narrow eyes, purple bob haircut, black hoodie with a yellow lightning-bolt patch, headset around her neck. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 **MR. GRANT**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of MR. GRANT — 60, round bald boss, bushy white mustache, tight brown suit, bright red tie. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Character reference portrait of MR. GRANT — 60, round bald boss, bushy white mustache, tight brown suit jacket, bright red tie. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 
 ## Shot list
@@ -71,7 +74,7 @@ Create Image with each prompt below, then click **+ Consistent Character** and s
 
 **Image Prompt**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Extreme close-up, vertical 9:16 composition. PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, leaning into camera with a sneaky grin, glasses flashing white, rubbing his hands together, center frame, eyeline to camera. Open-plan office at night, rows of desks, blue moonlight through tall windows, the green glow of an exit sign. Dynamic composition, subject fills the frame.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Extreme close-up, vertical 9:16 composition. PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, leaning into camera with a sneaky grin, glasses flashing white, rubbing his hands together, center frame, eyeline to camera. Open-plan office at night, rows of desks, blue moonlight through tall windows, the green glow of an exit sign. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -156,7 +159,7 @@ S05 — Pip drops from the vent. 2D hand-drawn animation look, clean bold line a
 
 **Image Prompt**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition. PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, hanging upside-down, both hands stretching for the glass dome, eyes huge behind his glasses, center frame, eyeline down to the donut. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. One golden glazed donut on a red velvet cushion under a glass dome. Dynamic composition, subject fills the frame.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, hanging upside-down, both hands stretching for the glass dome, eyes huge behind his glasses, center frame, eyeline down to the donut. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. One golden glazed donut on a red velvet cushion under a glass dome. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -190,7 +193,7 @@ S07 — Grant was waiting. 2D hand-drawn animation look, clean bold line art, fl
 
 **Image Prompt**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition. PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, falling face-first toward the desk, snapped extension cords flying around him, glasses popping off, center frame. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. Snapped orange extension cords, scattered papers. Dynamic composition, subject fills the frame.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, falling face-first toward the desk, snapped extension cords flying around him, glasses popping off, center frame. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. Snapped orange extension cords, scattered papers. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -224,7 +227,7 @@ S09 — Dot snatches the donut. 2D hand-drawn animation look, clean bold line ar
 
 **Image Prompt**
 ```
-2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition. PIP — 22, lanky intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, flat on the desk in a pile of papers, glasses crooked, grinning up and giving a shaky thumbs-up, center frame, eyeline to camera. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. Scattered papers. Dynamic composition, subject fills the frame.
+2D hand-drawn animation look, clean bold line art, flat cel shading, vibrant saturated colors, expressive faces, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. PIP — 22, intern, huge round glasses, messy orange hair sticking straight up, oversized blue sweater vest over a white shirt, red lanyard badge, flat on the desk in a pile of papers, glasses crooked, grinning up and giving a shaky thumbs-up, center frame, eyeline to camera. Corner boss office at night, big mahogany desk, city skyline through the window, a single desk-lamp spotlight. Scattered papers. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -234,4 +237,6 @@ S10 — Pip's verdict. 2D hand-drawn animation look, clean bold line art, flat c
 
 ## Edit notes
 
-Drag S01…S10 onto track 1 in order, click **Auto Align Clips**, then trim each clip to its target (Section 7c of PLAYBOOK.md). If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s; dialogue clips lose the first 0.3 s and last 0.6 s. Auto Align again, play from 0:00, confirm no gaps or frozen holds, then Save → Export Video (High / FullHD / mp4).
+Before assembling, play or scrub every spoken clip (S01, S03, S05, S07, S09, S10). If any letters or a caption are drawn into the picture, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
+
+**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S10 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose the first 0.3 s and last 0.9 s (3.8 s left), so the total runs a little over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Donut Job – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.

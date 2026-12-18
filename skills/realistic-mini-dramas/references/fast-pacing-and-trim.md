@@ -46,8 +46,15 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 - about 0.1 s before the first word and about 0.15 s after the last word
 - action shots: cut in as the motion starts, cut out on the impact or reaction
 
+### Caption check (before assembly)
+Play or scrub every spoken clip first. In the live test (2026-12-18) the video model drew a garbled subtitle into one spoken clip, although the prompt ended with `No music. No subtitles. No on-screen text.` If any letters or a caption appear in a clip, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line:
+```
+The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.
+```
+Use the new clip if it is clean. If it shows text again, keep the cleaner of the two and note it in the ledger and the delivery.
+
 ### Set the scale
-Click **Zoom in** 3 times. Now **40 px = 1 s**, **4 px = 0.1 s**, and each **Step forward/backward** press is about 0.1 s.
+Each **Zoom in** doubles the scale (seen live: about 20 px per second at the default zoom, about 80 px/s after two zoom-ins, about 160 px/s after three). Never use a fixed figure. Zoom in two or three times, then **measure pixels per second (PX)**: the width in pixels of a clip whose length you know (4 s or 5 s, its generation setting, before any trim) divided by that length. Example: a 5 s clip that is 807 px wide gives PX ≈ 161. Re-measure after any zoom change. Every trim in pixels below is seconds × PX.
 
 ### Method A: Cut + Delete (most reliable)
 1. Click the ruler at the clip's start. Step forward and watch the preview to find the first good frame.
@@ -56,14 +63,17 @@ Click **Zoom in** 3 times. Now **40 px = 1 s**, **4 px = 0.1 s**, and each **Ste
 4. Click **Auto Align Clips** (`+|+`). Re-read the timeline because positions shift.
 
 ### Method B: Edge drag
-Drag the right edge left by (seconds × 40) px, drag the left edge right by (seconds × 40) px, then click **Auto Align Clips**. Re-read the clip width after each drag.
+Drag the right edge left by (seconds × PX) px to trim the tail, drag the left edge right by (seconds × PX) px to trim the head, then click **Auto Align Clips** again (trimming leaves a gap). Re-read the clip width after each drag: the new width ÷ PX is the clip's new length. Seen live on 2026-12-18: at about 80.7 px/s, dragging a 5 s clip's right edge 24 px left cut 0.3 s, and the trim carried into the export.
 
 ### Fallback (can't judge media)
+If audio or motion cannot be inspected, these default amounts are estimates only. They are set so they never cut into a line: the first word lands within the first half-second, and every line ends by about second 4.
+
 | Clip | Remove start | Remove end | Result |
 |---|---|---|---|
-| 4 s, no dialogue | 0.5 s = 20 px | 1.0 s = 40 px | 2.5 s |
-| 5 s, dialogue | 0.3 s = 12 px | 0.6 s = 24 px | 4.1 s |
-Never go below 1.5 s (60 px).
+| 4 s, no dialogue | 0.5 s = 0.5 × PX | 1.0 s = 1.0 × PX | 2.5 s |
+| 5 s, dialogue | 0.3 s = 0.3 × PX | 0.9 s = 0.9 × PX | 3.8 s |
+
+Never go below 1.5 s (1.5 × PX) and never above 4 s. Because they protect the words, blind trims run a little long: a 45 s drama with 10 dialogue and 5 silent shots lands at about 50 s (10 × 3.8 + 5 × 2.5 = 50.5 s) instead of 45. Record every approximate trim in the ledger and say in the delivery that trimming and playback were approximate, not verified.
 
 ### Final pass
 Click **Auto Align Clips**, play from 0:00, and confirm there are no black frames, no gaps and no frozen holds.

@@ -1,4 +1,4 @@
-# Putting v1.0 on GitHub
+# Putting v1.2.0 on GitHub
 
 Repo: https://github.com/ai-playbooks/realistic-mini-dramas
 
@@ -9,10 +9,10 @@ The old version stays in git history, so you can always roll back.
 ```
 realistic-mini-dramas/
 ├── README.md               ← start here (how to use in ChatGPT / Claude)
-├── CHATGPT_SETUP.md        ← ChatGPT: Project/GPT instructions + short first message
+├── CHATGPT_SETUP.md        ← ChatGPT: Full access, routes, Project loader, where each prompt goes
 ├── SYSTEM_PROMPT.md        ← the short copy-paste prompt (loads PLAYBOOK.md from GitHub)
-├── PLAYBOOK.md             ← the full instructions the AI reads from GitHub
-├── PROMPT_COMPACT.md       ← short version for instruction-length limits
+├── PLAYBOOK.md             ← the full instructions the AI reads from GitHub (ends with the END OF PLAYBOOK marker)
+├── PROMPT_COMPACT.md       ← shortened playbook, a backup when GitHub is unreachable
 ├── AGENTS.md               ← tells Codex: run nothing, browser only
 ├── CLAUDE.md               ← tells Claude Code: run nothing, browser only
 ├── CHANGELOG.md
@@ -28,6 +28,11 @@ realistic-mini-dramas/
 │   ├── community-entry.md  ← paste into the DualUp community page
 │   └── troubleshooting.md  ← why the old version failed + fixes
 ├── examples/               ← new fast-paced examples (all files in the ZIP)
+├── playbook/               ← PLAYBOOK.md split into four parts (generated from PLAYBOOK.md)
+│   ├── part-1-rules-intake-script.md
+│   ├── part-2-style-and-character.md
+│   ├── part-3-shots-and-prompts.md
+│   └── part-4-edit-deliver-troubleshoot.md
 └── skills/
     └── realistic-mini-dramas/
         ├── SKILL.md
@@ -37,6 +42,8 @@ realistic-mini-dramas/
 ```
 
 Upload **everything inside the unzipped `realistic-mini-dramas/` folder**. The ZIP is the source of truth if this tree and the folder ever differ.
+
+**Coming from v1.1.x:** nothing needs deleting; upload and overwrite, including the new `playbook/` folder. Section (b) only applies to a repo that still holds v0.x files. After pushing, open `https://raw.githubusercontent.com/ai-playbooks/realistic-mini-dramas/main/PLAYBOOK.md` and check its last line is `END OF PLAYBOOK — Realistic Mini Dramas — v1.2.0 — Sections 0–9 complete.`, then open each of the four part URLs under `.../main/playbook/` and check it loads.
 
 ## (b) Delete these from the old repo
 
@@ -66,10 +73,10 @@ skills/realistic-mini-dramas/references/recovery.md
 
 1. Open https://github.com/ai-playbooks/realistic-mini-dramas.
 2. **Delete the old files.** For each folder or file in list (b), open it, click the **⋯** menu (or the trash icon), choose **Delete file** / **Delete directory**, and commit. Tip: deleting `src/`, `tests/`, `schemas/` and the four `examples/` folders covers most of it.
-3. **Upload the new files.** On the repo home page, click **Add file → Upload files**. Drag in everything from the unzipped `realistic-mini-dramas/` folder: the files *and* the `assets`, `docs`, `examples` and `skills` folders. GitHub keeps the folder structure.
-4. Commit message: `v1.0: zero-preflight browser workflow, style routing, dead-air trim`. Click **Commit changes**.
+3. **Upload the new files.** On the repo home page, click **Add file → Upload files**. Drag in everything from the unzipped `realistic-mini-dramas/` folder: the files *and* the `assets`, `docs`, `examples`, `playbook` and `skills` folders. GitHub keeps the folder structure.
+4. Commit message: `v1.2.0: live-test corrections, today's ChatGPT routes, checkpoints`. Click **Commit changes**.
 5. Check the tree on GitHub against section (a).
-6. **Optional tag:** **Releases → Draft a new release → Choose a tag →** type `v1.0.0` → **Create new tag** → title `v1.0.0` → **Publish release**.
+6. **Optional tag:** **Releases → Draft a new release → Choose a tag →** type `v1.2.0` → **Create new tag** → title `v1.2.0` → **Publish release**.
 
 `.gitignore` starts with a dot and may be hidden in Finder. Press **Cmd+Shift+.** to show it before dragging.
 
@@ -102,7 +109,7 @@ git status
 ```
 
 ```bash
-git commit -m "v1.0: zero-preflight browser workflow, style routing, dead-air trim"
+git commit -m "v1.2.0: live-test corrections, today's ChatGPT routes, checkpoints"
 ```
 
 ```bash
@@ -112,11 +119,11 @@ git push
 Tag the release:
 
 ```bash
-git tag -a v1.0.0 -m "v1.0.0: zero-preflight browser workflow"
+git tag -a v1.2.0 -m "v1.2.0: live-test corrections and ChatGPT update"
 ```
 
 ```bash
-git push origin v1.0.0
+git push origin v1.2.0
 ```
 
 If `git rm` complains that a path doesn't exist, drop that path from the command and re-run it. The `git rm` removes the old `skills/.../references/` folder in one go, and the `rsync` step then puts the new reference files back.
@@ -127,9 +134,9 @@ Page: https://community.dualup.com/@videoexpress/workflows/realistic-mini-dramas
 
 1. Open the workflow's edit view.
 2. Replace the page content with **`docs/community-entry.md`**, including the full system prompt in its code block.
-3. Set **Version** to `1.0.0`.
+3. Set **Version** to `1.2.0`.
 4. Update the short description and tags from the top of `docs/community-entry.md`.
 5. Keep the same thumbnail (`assets/thumbnail/thumbnail-1200x630.png`).
 6. Save or publish.
 
-**Rolling back:** the previous version is still in git history. On GitHub, open **Commits**, find the commit before the v1.0 commit, and **Browse files** to see or download it.
+**Rolling back:** the previous version is still in git history. On GitHub, open **Commits**, find the commit before the v1.2.0 commit, and **Browse files** to see or download it.

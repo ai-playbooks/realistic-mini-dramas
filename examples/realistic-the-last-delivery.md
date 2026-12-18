@@ -24,27 +24,30 @@ Photorealistic cinematic live-action, real people, natural skin texture, shot on
 
 ## Character Bible
 
-Paste the visual part verbatim into every image prompt where the character appears; the voice goes into the dialogue tone.
+Each character has two lines: the full line (first) and the upper-body line (second: hair, face, top and accessories only, nothing below the chest). The upper-body line goes into the character reference prompt and every close-up, extreme close-up and medium close-up Image Prompt, and close-ups and medium close-ups add "framed from mid-chest up, legs and feet out of frame"; the full line goes into medium, wide and over-the-shoulder Image Prompts. In the live test (2026-12-18) a close-up made from a full line naming trousers and boots, with a full-body reference, came out full-body. Paste the visual part verbatim; the voice goes into the dialogue tone.
 
 - `NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey cross-body messenger bag; voice: quick, husky, streetwise`
+  - upper-body: `NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey messenger-bag strap across the chest`
 - `VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand; voice: smooth, nervous, clipped`
+  - upper-body: `VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand` (same words: nothing in the full line sits below the chest)
 - `KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves; voice: deep, flat, gravelly`
+  - upper-body: `KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves` (same words: nothing in the full line sits below the chest)
 
 ## Character reference images (Section 4, once per character)
 
-Create Image with each prompt below, then click **+ Consistent Character** and save it under the character's name.
+Create Image with each prompt below (it returns two images: click the chest-up one to select it; if neither is chest-up, regenerate once), then hover it and click **Save Image** (the floppy icon; it lands in **Media Library → My Media → My AI Images**; if Save Image is missing, use **+ Consistent Character**). Note which My AI Images tile is which character. In each shot below, the named characters go into **Reference Photo** (and **Reference Photo 2** for a second one) via **Select Image → My AI Images → Choose**.
 
 **NIA**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey cross-body messenger bag. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey messenger-bag strap across the chest. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 **VICTOR**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 **KANE**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Character reference portrait of KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves. Front-facing, framed from mid-chest up, legs and feet out of frame, neutral expression, plain neutral background, even soft lighting, sharp focus on face.
 ```
 
 ## Shot list
@@ -76,7 +79,7 @@ Photorealistic cinematic live-action, real people, natural skin texture, shot on
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey cross-body messenger bag, standing at a penthouse door, rain dripping off her beanie, eyes snapping wide as she stares down at the shipping label on the box in her hands, center frame, eyeline down to the label. Marble penthouse hallway at midnight, brass wall sconces casting warm amber light from the sides, cold blue city glow from a window at the far end. One small brown cardboard box sealed with tape, a white shipping label on top. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey messenger-bag strap across the chest, standing at a penthouse door, rain dripping off her beanie, eyes snapping wide as she stares down at the shipping label on the box in her hands, center frame, eyeline down to the label. Marble penthouse hallway at midnight, brass wall sconces casting warm amber light from the sides, cold blue city glow from a window at the far end. One small brown cardboard box sealed with tape, a white shipping label on top. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -110,7 +113,7 @@ S02 — Victor yanks her inside. Photorealistic cinematic live-action, real peop
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand, back slammed against the closed front door, sweat on his forehead, one hand on the deadbolt, glaring at Nia off-screen left, center frame. Penthouse entryway at midnight, dark wood front door, cold blue window light from the left with warm amber lamp glow spilling in from the living room. One brass deadbolt. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand, back slammed against the closed front door, sweat on his forehead, one hand on the deadbolt, glaring at Nia off-screen left, center frame. Penthouse entryway at midnight, dark wood front door, cold blue window light from the left with warm amber lamp glow spilling in from the living room. One brass deadbolt. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -212,7 +215,7 @@ S08 — Kane strides the hallway. Photorealistic cinematic live-action, real peo
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey cross-body messenger bag, snatching the glowing black smartphone out of the box, the phone ringing in her hand, eyes flicking to the screen, center frame. Minimalist luxury penthouse living room at midnight, rain streaking floor-to-ceiling windows, city lights behind, cold blue window light from the left with one warm amber floor lamp on the right. One black smartphone. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey messenger-bag strap across the chest, snatching the glowing black smartphone out of the box, the phone ringing in her hand, eyes flicking to the screen, center frame. Minimalist luxury penthouse living room at midnight, rain streaking floor-to-ceiling windows, city lights behind, cold blue window light from the left with one warm amber floor lamp on the right. One black smartphone. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -229,7 +232,7 @@ S09 — The phone rings. Photorealistic cinematic live-action, real people, natu
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand, standing tall and suddenly calm, a thin smile, twirling Nia's courier ID badge on its lanyard, glasses catching the lamp light, screen right, eyeline to Nia off-screen left. Minimalist luxury penthouse living room at midnight, rain streaking floor-to-ceiling windows, city lights behind, cold blue window light from the left with one warm amber floor lamp on the right. One courier id badge on a yellow lanyard. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. VICTOR — 45, pale gaunt face, slicked-back salt-and-pepper hair, thin gold wire-rim glasses, open-collar white dress shirt with rolled sleeves, gold signet ring on his right hand, standing tall and suddenly calm, a thin smile, twirling Nia's courier ID badge on its lanyard, glasses catching the lamp light, screen right, eyeline to Nia off-screen left. Minimalist luxury penthouse living room at midnight, rain streaking floor-to-ceiling windows, city lights behind, cold blue window light from the left with one warm amber floor lamp on the right. One courier id badge on a yellow lanyard. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -280,7 +283,7 @@ S12 — Kane bursts in. Photorealistic cinematic live-action, real people, natur
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves, leaning out of an open window into heavy rain, gripping the frame, glaring down, seen from a low angle, center frame. High-rise window at night, heavy rain, magenta and cyan neon glow from the street below, cold blue light. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. KANE — 50, broad-shouldered, shaved head, thick black beard, navy doorman coat with brass buttons, black leather gloves, leaning out of an open window into heavy rain, gripping the frame, glaring down, seen from a low angle, center frame. High-rise window at night, heavy rain, magenta and cyan neon glow from the street below, cold blue light. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -314,7 +317,7 @@ S14 — Nia hits the alley. Photorealistic cinematic live-action, real people, n
 
 **Image Prompt**
 ```
-Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey cross-body messenger bag, riding the fixed-gear bike hard through the rain, the black smartphone clipped to the handlebars and glowing with an incoming call, a fierce half-smile, eyeline down to the phone, center frame. Rain-soaked city street at night, streaking red and cyan neon, motion-blurred traffic lights. One black smartphone on the handlebars. Dynamic composition, subject fills the frame.
+Photorealistic cinematic live-action, real people, natural skin texture, shot on a cinema camera, 35mm lens, shallow depth of field, dramatic motivated lighting, vertical 9:16. Close-up, vertical 9:16 composition, framed from mid-chest up, legs and feet out of frame. NIA — 26, Black woman, close-cropped natural hair under a rain-soaked charcoal beanie, dark brown eyes, small gold nose stud, rain-slick black courier jacket with a yellow reflective stripe across the chest, grey messenger-bag strap across the chest, riding the fixed-gear bike hard through the rain, the black smartphone clipped to the handlebars and glowing with an incoming call, a fierce half-smile, eyeline down to the phone, center frame. Rain-soaked city street at night, streaking red and cyan neon, motion-blurred traffic lights. One black smartphone on the handlebars. Dynamic composition, subject fills the frame.
 ```
 
 **Video and Audio Prompt**
@@ -324,4 +327,6 @@ S15 — Nia rides with the phone. Photorealistic cinematic live-action, real peo
 
 ## Edit notes
 
-Drag S01…S15 onto track 1 in order, click **Auto Align Clips**, then trim each clip to its target (Section 7c of PLAYBOOK.md). If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s; dialogue clips lose the first 0.3 s and last 0.6 s. Auto Align again, play from 0:00, confirm no gaps or frozen holds, then Save → Export Video (High / FullHD / mp4).
+Before assembling, play or scrub every spoken clip (S01, S03, S05, S07, S09, S10, S12, S13, S15). If any letters or a caption are drawn into the picture, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
+
+**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S15 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose the first 0.3 s and last 0.9 s (3.8 s left), so the total runs a little over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Last Delivery – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.
