@@ -1,4 +1,4 @@
-# Putting v1.2.0 on GitHub
+# Putting v1.3.0 on GitHub
 
 Repo: https://github.com/ai-playbooks/realistic-mini-dramas
 
@@ -27,7 +27,7 @@ realistic-mini-dramas/
 ├── docs/
 │   ├── community-entry.md  ← paste into the DualUp community page
 │   └── troubleshooting.md  ← why the old version failed + fixes
-├── examples/               ← new fast-paced examples (all files in the ZIP)
+├── examples/               ← includes mock-documentary-the-sound-archive.md
 ├── playbook/               ← PLAYBOOK.md split into four parts (generated from PLAYBOOK.md)
 │   ├── part-1-rules-intake-script.md
 │   ├── part-2-style-and-character.md
@@ -38,12 +38,13 @@ realistic-mini-dramas/
         ├── SKILL.md
         └── references/
             ├── videoexpress-ui-map.md   ← exact VideoExpress controls
+            ├── mock-documentary.md      ← scene study and interview direction
             └── fast-pacing-and-trim.md  ← pacing + dead-air trimming
 ```
 
 Upload **everything inside the unzipped `realistic-mini-dramas/` folder**. The ZIP is the source of truth if this tree and the folder ever differ.
 
-**Coming from v1.1.x:** nothing needs deleting; upload and overwrite, including the new `playbook/` folder. Section (b) only applies to a repo that still holds v0.x files. After pushing, open `https://raw.githubusercontent.com/ai-playbooks/realistic-mini-dramas/main/PLAYBOOK.md` and check its last line is `END OF PLAYBOOK — Realistic Mini Dramas — v1.2.0 — Sections 0–9 complete.`, then open each of the four part URLs under `.../main/playbook/` and check it loads.
+**Coming from v1.1.x or v1.2.x:** nothing needs deleting; upload and overwrite, including the new `playbook/` folder. Section (b) only applies to a repo that still holds v0.x files. After pushing, open `https://raw.githubusercontent.com/ai-playbooks/realistic-mini-dramas/main/PLAYBOOK.md` and check its last line is `END OF PLAYBOOK — Realistic Mini Dramas — v1.3.0 — Sections 0–9 complete.`, then open each of the four part URLs under `.../main/playbook/` and check it loads.
 
 ## (b) Delete these from the old repo
 
@@ -74,9 +75,9 @@ skills/realistic-mini-dramas/references/recovery.md
 1. Open https://github.com/ai-playbooks/realistic-mini-dramas.
 2. **Delete the old files.** For each folder or file in list (b), open it, click the **⋯** menu (or the trash icon), choose **Delete file** / **Delete directory**, and commit. Tip: deleting `src/`, `tests/`, `schemas/` and the four `examples/` folders covers most of it.
 3. **Upload the new files.** On the repo home page, click **Add file → Upload files**. Drag in everything from the unzipped `realistic-mini-dramas/` folder: the files *and* the `assets`, `docs`, `examples`, `playbook` and `skills` folders. GitHub keeps the folder structure.
-4. Commit message: `v1.2.0: live-test corrections, today's ChatGPT routes, checkpoints`. Click **Commit changes**.
+4. Commit message: `v1.3.0: add Mock Documentary direction and seven-clip example`. Click **Commit changes**.
 5. Check the tree on GitHub against section (a).
-6. **Optional tag:** **Releases → Draft a new release → Choose a tag →** type `v1.2.0` → **Create new tag** → title `v1.2.0` → **Publish release**.
+6. **Optional tag:** **Releases → Draft a new release → Choose a tag →** type `v1.3.0` → **Create new tag** → title `v1.3.0` → **Publish release**.
 
 `.gitignore` starts with a dot and may be hidden in Finder. Press **Cmd+Shift+.** to show it before dragging.
 
@@ -109,7 +110,7 @@ git status
 ```
 
 ```bash
-git commit -m "v1.2.0: live-test corrections, today's ChatGPT routes, checkpoints"
+git commit -m "v1.3.0: add Mock Documentary direction and seven-clip example"
 ```
 
 ```bash
@@ -119,11 +120,11 @@ git push
 Tag the release:
 
 ```bash
-git tag -a v1.2.0 -m "v1.2.0: live-test corrections and ChatGPT update"
+git tag -a v1.3.0 -m "v1.3.0: Mock Documentary"
 ```
 
 ```bash
-git push origin v1.2.0
+git push origin v1.3.0
 ```
 
 If `git rm` complains that a path doesn't exist, drop that path from the command and re-run it. The `git rm` removes the old `skills/.../references/` folder in one go, and the `rsync` step then puts the new reference files back.
@@ -134,9 +135,9 @@ Page: https://community.dualup.com/@videoexpress/workflows/realistic-mini-dramas
 
 1. Open the workflow's edit view.
 2. Replace the page content with **`docs/community-entry.md`**, including the full system prompt in its code block.
-3. Set **Version** to `1.2.0`.
+3. Set **Version** to `1.3.0`.
 4. Update the short description and tags from the top of `docs/community-entry.md`.
 5. Keep the same thumbnail (`assets/thumbnail/thumbnail-1200x630.png`).
 6. Save or publish.
 
-**Rolling back:** the previous version is still in git history. On GitHub, open **Commits**, find the commit before the v1.2.0 commit, and **Browse files** to see or download it.
+**Rolling back:** the previous version is still in git history. On GitHub, open **Commits**, find the commit before the v1.3.0 commit, and **Browse files** to see or download it.

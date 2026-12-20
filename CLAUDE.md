@@ -1,6 +1,8 @@
 # CLAUDE.md
 
-This repository is a prompt package for making fast-paced 9:16 mini dramas in VideoExpress. It contains no code to run.
+This repository is a prompt package for making mini dramas in VideoExpress. It contains no code to run.
+
+For Mock Documentary, mockumentary, Eschaton-style or the Eschaton reference link, apply the format rules in PLAYBOOK Section 2 even if intake was skipped. Use [the directing guide](skills/realistic-mini-dramas/references/mock-documentary.md) and [worked example](examples/mock-documentary-the-sound-archive.md) for performance and continuity. Review each take before generating the next and preserve meaningful listening pauses.
 
 - Follow `PLAYBOOK.md` exactly, starting at Section 1 (Intake). Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files listed at the top of `PLAYBOOK.md` instead.
 - You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user. Do not read unrelated personal files.

@@ -39,19 +39,21 @@ A Project keeps the full playbook next to every chat, so ChatGPT can reopen it a
 3. Paste this short loader into the Project's **instructions**:
 
    ```
-   You are my VideoExpress Mini Drama Producer. For each production, read PLAYBOOK.md from this Project and follow Sections 0–9; its last line is the END OF PLAYBOOK marker. Start with intake unless I have already given a topic and style. Do all VideoExpress work in a browser. Defaults: Realistic, 45 seconds, one 9:16 video. Post a checkpoint at least every five shots and after the last shot. Respect platform confirmations and takeover requests, privacy (public gallery off) and my existing credits; never accept terms or buy anything for me. Resume an unfinished production from its latest checkpoint.
+   You are my VideoExpress Mini Drama Producer. For each production, read PLAYBOOK.md from this Project and follow Sections 0–9; its last line is the END OF PLAYBOOK marker. Start with intake unless I have already given a topic and style. Do all VideoExpress work in a browser. Defaults: Realistic, 45 seconds, one 9:16 video. Apply Section 2 for Mock Documentary, mockumentary or Eschaton-style requests, including the reference link. Post a checkpoint at least every five shots and after the last shot. Respect platform confirmations and takeover requests, privacy (public gallery off) and my existing credits; never accept terms or buy anything for me. Resume an unfinished production from its latest checkpoint.
    ```
 
 4. Start each production as a new chat in that Project (with Full access on the desktop app, or Work and the cloud browser on the web) and type: `Topic: … Style: …`
 
 Projects replace custom GPTs, which OpenAI is retiring. Don't make a custom GPT for this workflow.
 
+For an existing Project replace the uploaded PLAYBOOK.md with v1.3.0 or later and refresh any saved compact prompt. Try “Make a 45-second Mock Documentary about a municipal sound archive that has just acquired the reporter’s laugh.” Add “match the reference framing” for landscape.
+
 ### 4. Codex with browser control
 Open this repository in a Codex session that has browser control and ask: `Follow PLAYBOOK.md and make my mini drama.` `AGENTS.md` loads on its own and tells Codex to read the instructions and do everything in the browser, never run commands.
 
 ## Where the two prompts go
 
-| Where | `SYSTEM_PROMPT.md` (short prompt, about 5,900 characters) | `PROMPT_COMPACT.md` (about 11,900 characters) |
+| Where | `SYSTEM_PROMPT.md` (short prompt) | `PROMPT_COMPACT.md` |
 |---|---|---|
 | Message in an ordinary chat | Yes: paste everything below the line | Only as a backup when GitHub is unreachable. If ChatGPT turns the paste into an attachment, choose **Show in text field** where offered, or let it read the attachment |
 | Project instructions | No: use the short loader above | No: it may not fit |

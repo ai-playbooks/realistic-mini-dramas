@@ -2,7 +2,7 @@
 
 Observed live in the signed-in editor at https://app.videoexpress.ai/ on 2026-10-23 and corrected from a live test run on 2026-12-18. Labels are shown **bold**, exactly as they appear. If the UI changes, find the control by its visible text and keep going.
 
-The app steps were checked in a small full run in the live app on 2026-12-18 (a 3D-style test, two shots, in 9:16 and 16:9, from character image to saved projects and exports). Not yet verified live with this playbook: a full-length drama and the Realistic style.
+The app steps were checked in a small full run in the live app on 2026-12-18 (a 3D-style test, two shots, in 9:16 and 16:9, from character image to saved projects and exports). Not yet verified live with this playbook: a full-length drama, Realistic and Mock Documentary.
 
 ## Top bar and the ≡ menu (seen live on 2026-12-18)
 - At narrower browser widths the top bar shows only **Save**, the orange **Export Video** button and **My Videos**. Wider windows may show more items.
@@ -18,12 +18,12 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 
 | Control | Default | Set it to |
 |---|---|---|
-| **Landscape 16:9** / **Vertical 9:16** | Vertical | **Vertical 9:16** |
+| **Landscape 16:9** / **Vertical 9:16** | Vertical | **Vertical 9:16** by default, **Landscape 16:9** for a requested wide Mock Documentary |
 | **Image Prompt** (textarea) | keeps last value | select all, delete, type the new prompt |
 | **Video and Audio Prompt** (textarea) | keeps last value | select all, delete, type a new prompt starting with `S## —` |
 | **Multi-Shot** toggle (next to Video and Audio Prompt) | off | leave it alone (off) |
-| **Image Type** (select) | Human | Realistic → **Photorealistic (Cinematic)**; 3D → **3D**; 2D → **2D**; other → **Other**. Set it before Creative mode |
-| **Use Creative mode** | off | Realistic **OFF**; every other style **ON**. Ticking it greys out **Image Type** |
+| **Image Type** (select) | Human | Realistic and Mock Documentary → **Photorealistic (Cinematic)**; 3D → **3D**; 2D → **2D**; other → **Other**. Set it before Creative mode |
+| **Use Creative mode** | off | Realistic and Mock Documentary **OFF**; every other style **ON**. Ticking it greys out **Image Type** |
 | **Automatically enhance my image prompt** | **on** | **OFF** (it rewrites your character text) |
 | **Use Consistent Character** + **Reference Photo** / **Reference Photo 2** | may already be ticked; slots can keep the previous shot's images | ON if a saved character is in this shot, else OFF. **Reference Photo** = the main character, **Reference Photo 2** = a second one, else empty: **Select Image** → single-click **My AI Images** → the portrait → **Choose** (the route used in the live test). Leave **Use from Library** and **Multi-Shot** alone |
 | **Lipsync HD Video** / **Narration Video (Choose my Audio)** | off | OFF |
@@ -31,7 +31,7 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 | **Advanced Mode** | off | **ON** |
 | → **Automatically enhance my video prompt** | showed unticked once Advanced Mode was on | check it is unticked |
 | → **Video Only (No Sound)** | off | OFF |
-| → **Manual Video Length, sec** (slider 3–10, step 1) | **5** when first ticked; then keeps its value between shots while the dialog stays open | ON, then set the slider to **4** (no dialogue) or **5** (dialogue) and read it back before **Create Video** |
+| → **Manual Video Length, sec** (slider 3–10, step 1) | **5** when first ticked; then keeps its value between shots while the dialog stays open | ON, then set the slider to the planned raw length for Mock Documentary, otherwise **4** (no dialogue) or **5** (dialogue) and read it back before **Create Video** |
 | Buttons | | **Enhance Prompt** (don't use) · **Create Image** · **+ Consistent Character** (fallback save only) · **Create Video** |
 
 ### Character reference images (seen live on 2026-12-18)
@@ -74,7 +74,7 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 
 ## Timeline editor (seen live on 2026-12-18)
 - **Preview** top-left, with the canvas buttons **Landscape 16:9** / **Vertical 9:16** above it. Player buttons: **Step backward**, **Play**, **Step forward**. The time readout shows whole seconds only.
-- **Canvas after New:** it keeps no fixed default (in the live test it was Landscape once and Vertical once, carried over from the previous project). Always click **Vertical 9:16** BEFORE dragging any clip in, even if it already looks selected. Re-read which one is selected before export.
+- **Canvas after New:** it keeps no fixed default (in the live test it was Landscape once and Vertical once, carried over from the previous project). Always click the planned canvas (**Vertical 9:16** by default) BEFORE dragging any clip in, even if it already looks selected. Re-read which one is selected before export.
 - **Timeline toolbar:** Undo · Redo | **Zoom out** · **Zoom in** | Add track below · Add track at top | Copy · Paste · **Cut** (scissors, which splits the clip under the playhead; no selection needed) | Save current frame.
 - **Track row, left side:** **Auto Align Clips** (`+|+`, packs clips together and closes gaps) · Fast Cut Toggle · Mute · Disable video · trash. ⚠️ The trash icon deletes the whole TRACK. Never use it for a clip.
 - **Adding clips:** drag a thumbnail from My AI Videos onto track 1. The first clip dropped on an empty track snaps to 00:00; later clips land where they are dropped and can leave gaps, so always click **Auto Align Clips** afterwards.
@@ -89,6 +89,6 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 
 ## Save and export (seen live on 2026-12-18)
 1. **New** (**≡** menu) starts a clean project with two empty tracks. Click **Save**: on a new project it opens a **Save project** dialog with a **Project name:** field, so the first **Save** names it. Type `[Title] – Mini Drama` (en dashes are accepted). Toast: "Project is successfully saved." Use **Save Project As** (arrow next to **Save**) only if that arrow is visible and the name must change. **Open** (**≡** menu) shows the **Open Project** list, where you can check the project is saved under its name.
-2. Click **Export Video**. The dialog has **File name** (prefilled with the project name), **Quality**, **Resolution** and **Format**. Check they read **High** / **FullHD** / **mp4** (they were already the defaults in the live test) and click **Create** (the button is not called "Export"). Toast: "Your movie creation is currently number N in the queue." FullHD is 1080×1920 for 9:16. Exports took about 2 to 3 minutes.
+2. Click **Export Video**. The dialog has **File name** (prefilled with the project name), **Quality**, **Resolution** and **Format**. Check they read **High** / **FullHD** / **mp4** (they were already the defaults in the live test) and click **Create** (the button is not called "Export"). Toast: "Your movie creation is currently number N in the queue." FullHD is 1080×1920 for 9:16. For a wide documentary check for 1920×1080. Exports took about 2 to 3 minutes.
 3. **Export Video while another export runs:** clicking **Export Video** may open a **Progress 1/1** box for an earlier export, with **Stop** and **Close**. Click **Close**, never **Stop** (Stop kills that export), wait about 30 seconds, then click **Export Video** again.
 4. **My Videos** (top bar) opens as a dialog inside the editor, with **Play**, **Download** and **Delete** icons on each row; never click **Delete**. The finished file has a download link. Files are hosted for up to 50 days. An export still queued when the session must end is reported as queued, with the project name and resume steps; re-export only after it has clearly failed.

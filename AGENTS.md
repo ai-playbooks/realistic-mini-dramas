@@ -2,6 +2,8 @@
 
 This repository is a **prompt package**. It contains no software.
 
+For Mock Documentary, mockumentary, Eschaton-style or the Eschaton reference link, apply the format rules in PLAYBOOK Section 2 even if intake was skipped. Use [the directing guide](skills/realistic-mini-dramas/references/mock-documentary.md) and [worked example](examples/mock-documentary-the-sound-archive.md) for performance and continuity. Review each take before generating the next and preserve meaningful listening pauses.
+
 ## What to do
 1. Read `PLAYBOOK.md` (the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files listed at the top of `PLAYBOOK.md` instead.
 2. Do all production work in the VideoExpress web app (https://app.videoexpress.ai/) with your **browser tool**.

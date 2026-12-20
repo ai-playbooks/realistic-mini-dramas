@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 (2026-12-20) — Mock Documentary
+
+- Added an opt-in interview format based on a study of [Victor Banya’s Eschaton](https://postfolio.so/victorbanya/work/eschaton-mock-documentary). Standard fast dramas retain their existing timing.
+- Added a [directing guide](skills/realistic-mini-dramas/references/mock-documentary.md) and [The Sound Archive](examples/mock-documentary-the-sound-archive.md), an original 45-second production with two portraits, seven prompt pairs and an edit plan.
+- Added serial review, last usable frame continuity, meaningful reaction holds and optional landscape framing. Updated the agent instructions, both prompts, split playbook, setup, community copy and reference material.
+- No new live VideoExpress run. The earlier two-shot 3D check applies only to the workflow described in 1.2.0.
+
 ## 1.2.0 (2026-12-18): live-test corrections and today's ChatGPT
 
 The app steps were checked in a small full run in the live app on 2026-12-18 (a 3D-style test, two shots, in 9:16 and 16:9, from character image to saved projects and exports). Not yet verified live with this playbook: a full-length drama and the Realistic style.

@@ -1,5 +1,7 @@
 # Fast pacing and dead-air trimming
 
+> Standard formats only. For [Mock Documentary](mock-documentary.md), use the interview timing and reaction checks in PLAYBOOK Sections 2, 5, 6 and 7c. Skip this guide’s verb bans, silence thresholds and blind trims.
+
 Short-form video lives or dies in the first second, and every frozen frame loses viewers. This guide is the detail behind PLAYBOOK.md Sections 2, 6 and 7c.
 
 ## 1. Hook formulas for S01 (pick one)
